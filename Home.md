@@ -1,5 +1,3 @@
-# DiGi.Geometry.Random Wiki
-
 Stochastic geometry and coordinate sampling tools, facilitating random layout generation, boundary testing, and Monte Carlo spatial experiments.
 
 * **Target Framework:** `netstandard2.0`
