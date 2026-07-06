@@ -2,6 +2,8 @@
 
 Stochastic geometry and coordinate sampling tools, facilitating random layout generation, boundary testing, and Monte Carlo spatial experiments.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)
